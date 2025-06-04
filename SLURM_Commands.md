@@ -1,8 +1,8 @@
 
 SLURM templates 
-1. [slurm_template.sh](https://github.com/ibarrjua-1/skills-introduction-to-github/blob/main/slurm_template.sh)
-2. [slurm_array.sh](https://github.com/ibarrjua-1/skills-introduction-to-github/blob/main/slurm_array.sh) 
-3. [slurm_cpu.sh](https://github.com/ibarrjua-1/skills-introduction-to-github/blob/main/slurm_cpu.sh)
+1. [slurm_template.sh](https://github.com/Karthikeyan-Lab-Caltech/wiki/blob/main/slurm_template.sh)
+2. [slurm_array.sh](https://github.com/Karthikeyan-Lab-Caltech/wiki/blob/main/slurm_array.sh) 
+3. [slurm_cpu.sh](https://github.com/Karthikeyan-Lab-Caltech/wiki/blob/main/slurm_cpu.sh)
 
 
 ### Template Structure 
