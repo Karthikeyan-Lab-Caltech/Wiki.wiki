@@ -7,3 +7,5 @@
 * List of useful modules and what they do 
 
 * A troubleshooting method of how to install a new tool. 
+
+* How to test with bash instead of sbatch 
