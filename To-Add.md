@@ -8,4 +8,6 @@
 
 * A troubleshooting method of how to install a new tool. 
 
-* How and when to test slurm with bash instead of sbatch 
+* How and when to test slurm with bash instead of sbatch '
+
+* sbatch debug explanation 
