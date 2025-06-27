@@ -48,3 +48,7 @@ For everything inside a directory
 
 
 </details>
+
+### Misc.
+
+Count the number of folders in your current folder: `find * -maxdepth 0 -type d | wc -l`
