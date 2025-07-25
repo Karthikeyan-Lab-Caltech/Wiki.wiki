@@ -17,6 +17,8 @@
 
 `mv $file1 $file2` - rename file1 into file2
 
+`sed 's/SEARCH/REPLACE/g' $file1 > $file2` - find and replace all occurrences of SEARCH with REPLACE
+
 From computer (while not ssh into HPC)
 
 `scp $file1 user@login.hpc.caltech.edu:/$file1` - Upload file1 from computer onto HPC 
