@@ -15,7 +15,7 @@ Using terminal (Mac) , CMD (Windows), or iTerm2:
 ## 3. Folder Structure and Organization
 Due to the migration of HPC groups from `/central` to `/resnick` the group will need to migrate from `/central/groups/enviromics` into `/resnick/groups/enviromics`.
 
-In the process of moving hopefully we can reorganize the HPC. The current HPC group is quiete disorganised and the goals of the reorganisiation are to **prevent data reducndancy, streamline tool sharing, and keep the group organized.**
+In the process of moving hopefully we can reorganize the HPC. The current HPC group is quite disorganized and the goals of the reorganization are to **prevent data redundancy, streamline tool sharing, and keep the group organized.**
 
 The overall organization will be split into 3 shared directories as well as an individual folder for each user. 
 
