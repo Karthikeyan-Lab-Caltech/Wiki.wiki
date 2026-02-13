@@ -6,17 +6,39 @@ Using terminal (Mac) , CMD (Windows), or iTerm2:
  
 * Login with SSH: `ssh user@login.hpc.caltech.edu`
 * Then type your Caltech password (you will not be able to see as you type)
-* Open multiple SSH windows without re-entering password/multifactor authentication: https://www.hpc.caltech.edu/documentation/faq/is-there-a-way-to-avoid-entering-my-password-in-new-ssh-windows 
-
+* Open multiple SSH windows without re-entering password/multifactor authentication: [Caltech HPC Documentation] (https://www.hpc.caltech.edu/documentation/faq/is-there-a-way-to-avoid-entering-my-password-in-new-ssh-windows) 
 
 ## 2. Essential Commands
 [Essential Commands](Essential_Commands)
 
 ## 3. Connecting VS Code <--> HPC 
+* On VS Code, install the extension "Remote"
+* Once installed, Cmd-Shift-P
+* Click "Remote-SSH: Connect to Host..." and enter Caltech HPC credentials
+* The first time you log on, it'll take a few minutes
 
 ## 4. Requesting HPC Resources for a Jupyter Notebook
 ### Helpful for using Jupyter Notebooks to debug code on HPC CPUs/GPUs
 
+* SSH into HPC on VS Code
+* First-time: Need to make conda env visible to Jupyter notebooks [Caltech HPC Documentation] (https://www.hpc.caltech.edu/documentation/software-and-modules/jupyter-notebook)
+** 'conda activate base'
+** 'conda install ipykernel'
+** 'python -m ipykernel install --user --name base --display-name "Python (base)"'
+** 'conda activate my-new-env'
+** 'conda install ipykernel'
+** 'python -m ipykernel install --user --name my-new-env --display-name "Python (my-new-env)"'
+
+* Request GPU resources on HPC on terminal using 'srun'
+** 'srun --pty -t 00:40:00 -N 1 -p gpu --gres=gpu:p100:1 /bin/bash'
+** Activate your desired conda env
+** 'module load jupyter-ood/7.1.2'
+** 'jupyter notebook --ip=0.0.0.0 --no-browser'
+*** copy the https starting with http://hpc-XX-XX.cm.cluster:8888
+** Open the desired jupyter notebook on VS Code
+** Select Kernel --> Existing Jupyter Server --> Paste URL --> Select "Python (conda-env)"
+
+* Ask Zahra if your have questions!
 
 ## 4. Folder Structure and Organization
 Due to the migration of HPC groups from `/central` to `/resnick` the group will need to migrate from `/central/groups/enviromics` into `/resnick/groups/enviromics`.
@@ -55,21 +77,21 @@ Naming Conventions - TBD
 1. Update the [data list](Data) 
 2. Set Read-Only permission 
 
-## 4. Job Submission 
+## 5. Job Submission 
 
 [SLURM Commands](SLURM_Commands)
 
-## 5. Modules and Enviroments 
+## 6. Modules and Enviroments 
 
 [Modules and Environments](modules_conda)
 
-## 6. Text Processing 
+## 7. Text Processing 
 
 [Text Processing ](text_processing)
 
-## 7. Git Hub
+## 8. Git Hub
 
 [Git Hub ](git_hub)
 
-## 8. To-Add
+## 9. To-Add
 [To-Add ](To-Add)
