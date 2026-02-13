@@ -22,21 +22,21 @@ Using terminal (Mac) , CMD (Windows), or iTerm2:
 
 * SSH into HPC on VS Code
 * First-time: Need to make conda env visible to Jupyter notebooks [Caltech HPC Documentation](https://www.hpc.caltech.edu/documentation/software-and-modules/jupyter-notebook)
-  > 'conda activate base'
-  > 'conda install ipykernel'
-  > 'python -m ipykernel install --user --name base --display-name "Python (base)"'
-  > 'conda activate my-new-env'
-  > 'conda install ipykernel'
-  > 'python -m ipykernel install --user --name my-new-env --display-name "Python (my-new-env)"'
+  > 'conda activate base'<br>
+  > 'conda install ipykernel'<br>
+  > 'python -m ipykernel install --user --name base --display-name "Python (base)"'<br>
+  > 'conda activate my-new-env'<br>
+  > 'conda install ipykernel'<br>
+  > 'python -m ipykernel install --user --name my-new-env --display-name "Python (my-new-env)"'<br>
 
 * Request GPU resources on HPC on terminal using 'srun'
-  > 'srun --pty -t 00:40:00 -N 1 -p gpu --gres=gpu:p100:1 /bin/bash'
-  > Activate your desired conda env
-  > 'module load jupyter-ood/7.1.2'
-  > 'jupyter notebook --ip=0.0.0.0 --no-browser'
-  >  * copy the https starting with http://hpc-XX-XX.cm.cluster:8888
-  > Open the desired jupyter notebook on VS Code
-  > Select Kernel --> Existing Jupyter Server --> Paste URL --> Select "Python (conda-env)"
+  > 'srun --pty -t 00:40:00 -N 1 -p gpu --gres=gpu:p100:1 /bin/bash'<br>
+  > Activate your desired conda env<br>
+  > 'module load jupyter-ood/7.1.2'<br>
+  > 'jupyter notebook --ip=0.0.0.0 --no-browser'<br>
+  >  * copy the https starting with http://hpc-XX-XX.cm.cluster:8888<br>
+  > Open the desired jupyter notebook on VS Code<br>
+  > Select Kernel --> Existing Jupyter Server --> Paste URL --> Select "Python (conda-env)"<br>
 
 * Ask Zahra if your have questions!
 
