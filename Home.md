@@ -5,14 +5,20 @@
 Using terminal (Mac) , CMD (Windows), or iTerm2: 
  
 * Login with SSH: `ssh user@login.hpc.caltech.edu`
-* Then type your Caltech password (you will not be able to see as you type) 
+* Then type your Caltech password (you will not be able to see as you type)
+* Open multiple SSH windows without re-entering password/multifactor authentication: https://www.hpc.caltech.edu/documentation/faq/is-there-a-way-to-avoid-entering-my-password-in-new-ssh-windows 
 
 
 ## 2. Essential Commands
 [Essential Commands](Essential_Commands)
 
+## 3. Connecting VS Code <--> HPC 
 
-## 3. Folder Structure and Organization
+## 4. Requesting HPC Resources for a Jupyter Notebook
+### Helpful for using Jupyter Notebooks to debug code on HPC CPUs/GPUs
+
+
+## 4. Folder Structure and Organization
 Due to the migration of HPC groups from `/central` to `/resnick` the group will need to migrate from `/central/groups/enviromics` into `/resnick/groups/enviromics`.
 
 In the process of moving hopefully we can reorganize the HPC. The current HPC group is quite disorganized and the goals of the reorganization are to **prevent data redundancy, streamline tool sharing, and keep the group organized.**
