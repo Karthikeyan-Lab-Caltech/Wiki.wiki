@@ -34,7 +34,7 @@ Using terminal (Mac) , CMD (Windows), or iTerm2:
   > Activate your desired conda env
   > 'module load jupyter-ood/7.1.2'
   > 'jupyter notebook --ip=0.0.0.0 --no-browser'
-    * copy the https starting with http://hpc-XX-XX.cm.cluster:8888
+  >  * copy the https starting with http://hpc-XX-XX.cm.cluster:8888
   > Open the desired jupyter notebook on VS Code
   > Select Kernel --> Existing Jupyter Server --> Paste URL --> Select "Python (conda-env)"
 
