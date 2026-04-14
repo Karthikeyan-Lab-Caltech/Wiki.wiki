@@ -21,6 +21,20 @@ From computer (while not ssh into HPC)
 
 `scp $file1 user@login.hpc.caltech.edu:/$file1` - Upload file1 from computer onto HPC 
 
+From web to HPC
+
+`curl -O $url` - Get a file from the Internet according to a URL (use `-C -` to resume interrupted download)
+
+`cat $file1 $file2 > $new_file` - concatenate file1 and file into new_file (new_file will overwrite existing files with same name)
+
+`cat $file1 $file2 >> $file3` - append file1 and file2 onto file3 (creates file3 if it does not already exist) 
+
+### Terminal Operations
+
+`clear` - clear the terminal display
+
+`tmux ...` - [tmux] (https://www.redhat.com/en/blog/introduction-tmux-linux) is a useful tool for splitting HPC windows that will continue to run even if SSH disconnects 
+
 ### Permisions 
 See permissions with `ls -l` 
 
