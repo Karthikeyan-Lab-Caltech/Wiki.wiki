@@ -41,3 +41,11 @@ The third change is using the SLURM_ARRAY_TASK_ID variable to select one file pe
 `fasta_file=${fasta_files[$((SLURM_ARRAY_TASK_ID - 1))]}`
 
 This ensures that each array task processes a different file. Then, by using `${fasta_file}` in your command, the Slurm job will execute on each file independently.
+
+### Cron Jobs (Regularly Scheduled Jobs)
+
+[crontab] (https://www.geeksforgeeks.org/linux-unix/crontab-in-linux-with-examples/) is a linux command to manage schedule tasks that run at specific times or intervals (for example, backing up cluster data to local NAS or periodically checking). By default, cron will send an email with any job output (i.e. STDOUT, STDERR). 
+
+`crontab -e` - opens default editor (i.e. nano or vim) to add/edit cron jobs
+`crontab -l` - list cron jobs for current user
+
