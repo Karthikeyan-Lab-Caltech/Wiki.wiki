@@ -33,7 +33,7 @@ From web to HPC
 
 `clear` - clear the terminal display
 
-`tmux ...` - [tmux] (https://www.redhat.com/en/blog/introduction-tmux-linux) is a useful tool for splitting HPC windows that will continue to run even if SSH disconnects 
+`tmux ...` - [tmux](https://www.redhat.com/en/blog/introduction-tmux-linux) is a useful tool for splitting HPC windows that will continue to run even if SSH disconnects 
 
 ### Permisions 
 See permissions with `ls -l` 
