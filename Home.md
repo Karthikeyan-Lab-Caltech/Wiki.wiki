@@ -85,13 +85,25 @@ Naming Conventions - TBD
 
 [Modules and Environments](modules_conda)
 
-## 7. Text Processing 
+## 7. Downloading sequences from Illumina basespace
+The basespace cli tools is installed in enviromics/tool. To use it,
+> First add the dir to your path: `export PATH="/resnick/groups/enviromics/tools:$PATH"`.
+> Then login to your basespace account (where the fastq files were transferred) using `basespace auth`.
+> List your projects `basespace list projects`.
+> Download using the numeric project id:
+```basespace download project \
+    -i PROJECT_ID \
+    -o /output/dir```
+
+
+
+## 8. Text Processing 
 
 [Text Processing ](text_processing)
 
-## 8. Git Hub
+## 9. Git Hub
 
 [Git Hub ](git_hub)
 
-## 9. To-Add
+## 10. To-Add
 [To-Add ](To-Add)
