@@ -91,9 +91,11 @@ The basespace cli tools is installed in enviromics/tool. To use it,
 > Then login to your basespace account (where the fastq files were transferred) using `basespace auth`.
 > List your projects `basespace list projects`.
 > Download using the numeric project id:
-```basespace download project \
+```
+basespace download project \
     -i PROJECT_ID \
-    -o /output/dir```
+    -o /output/dir
+```
 
 
 
